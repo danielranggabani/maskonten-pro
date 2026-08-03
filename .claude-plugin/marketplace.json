@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "maskonten-pro",
+  "description": "Bikin carousel konsisten sama brand kamu, langsung dari Claude Code.",
+  "owner": {
+    "name": "MasKonten"
+  },
+  "plugins": [
+    {
+      "name": "maskonten-pro",
+      "description": "Wawancara brand, kunci gaya visual, dua belas jenis konten, komposit gambar, kalender, dan laporan.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

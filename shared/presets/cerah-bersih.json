@@ -1,0 +1,6 @@
+{
+  "nama": "cerah bersih",
+  "catatan": "terang, warna hidup, tanpa tekstur. cocok untuk produk dan makanan.",
+  "grade": { "exposure": 1.08, "contrast": 1.06, "saturation": 1.12, "temp": 4 },
+  "texture": {}
+}

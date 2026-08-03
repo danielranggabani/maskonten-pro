@@ -1,0 +1,6 @@
+{
+  "nama": "hangat lembut",
+  "catatan": "nada hangat, kontras rendah. cocok untuk cerita personal dan testimoni.",
+  "grade": { "exposure": 1.04, "contrast": 0.95, "saturation": 0.95, "temp": 12 },
+  "texture": { "grain": 8, "vignette": 16 }
+}

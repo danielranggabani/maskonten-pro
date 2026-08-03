@@ -1,0 +1,6 @@
+{
+  "nama": "koran lama",
+  "catatan": "halftone kasar seperti cetakan koran. cocok untuk konten sejarah.",
+  "grade": { "exposure": 1.05, "contrast": 1.3, "saturation": 0.0 },
+  "texture": { "halftone": true, "halftone_size": 3, "grain": 8, "vignette": 20 }
+}

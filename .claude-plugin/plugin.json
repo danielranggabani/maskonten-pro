@@ -1,0 +1,31 @@
+{
+  "name": "maskonten-pro",
+  "version": "0.2.0",
+  "description": "Bikin carousel konsisten sama brand kamu: wawancara brand, kunci gaya visual, dua belas jenis konten, komposit gambar, kalender, dan laporan.",
+  "author": {
+    "name": "MasKonten"
+  },
+  "keywords": [
+    "carousel",
+    "instagram",
+    "konten",
+    "branding",
+    "social media",
+    "content plan"
+  ],
+  "skills": [
+    "./skills/maskonten-brand",
+    "./skills/maskonten-calendar",
+    "./skills/maskonten-caption",
+    "./skills/maskonten-doctor",
+    "./skills/maskonten-edit",
+    "./skills/maskonten-image",
+    "./skills/maskonten-kpi",
+    "./skills/maskonten-make",
+    "./skills/maskonten-plan",
+    "./skills/maskonten-recap",
+    "./skills/maskonten-report",
+    "./skills/maskonten-setup",
+    "./skills/maskonten-style"
+  ]
+}

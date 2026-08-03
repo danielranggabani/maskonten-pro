@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Laporan konten {{PERIODE}} — {{BRAND}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* Laporan performa konten. Dibuka di peramban, dicetak jadi PDF lewat
+     export-pdf.mjs ukuran A4. Kesimpulan sengaja ditaruh di halaman pertama. */
+  :root{
+    --ink:{{INK}};
+    --muted:#6b7280;
+    --line:#e5e7eb;
+    --accent:{{ACCENT}};
+    --naik:#059669;
+    --turun:#dc2626;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;
+    max-width:860px;margin:0 auto;padding:40px 44px;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  header{border-bottom:3px solid var(--ink);padding-bottom:16px}
+  header .brand{font-size:13px;font-weight:700;letter-spacing:.16em;
+                text-transform:uppercase;color:var(--muted)}
+  h1{font-size:34px;font-weight:800;letter-spacing:-.03em;margin-top:6px}
+  header .tgl{font-size:13px;color:var(--muted);margin-top:6px}
+
+  h2{font-size:20px;font-weight:800;letter-spacing:-.02em;
+     margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  h3{font-size:15px;font-weight:700;margin-bottom:4px}
+  p{font-size:14px;line-height:1.6;margin-bottom:10px}
+
+  /* angka utama */
+  .angka{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+  .angka .k{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .angka .n{font-size:27px;font-weight:800;letter-spacing:-.03em}
+  .angka .l{font-size:11px;font-weight:600;letter-spacing:.08em;
+            text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .angka .d{font-size:12px;font-weight:700;margin-top:5px}
+  .naik{color:var(--naik)}
+  .turun{color:var(--turun)}
+
+  /* kesimpulan di halaman pertama */
+  .kesimpulan{
+    background:#f9fafb;border-left:4px solid var(--accent);
+    border-radius:0 8px 8px 0;padding:16px 20px;margin-top:22px;
+  }
+  .kesimpulan ul{margin:8px 0 0 18px}
+  .kesimpulan li{font-size:14px;line-height:1.55;margin-bottom:6px}
+
+  /* daftar konten menang dan tertinggal */
+  .konten{display:grid;grid-template-columns:96px 1fr auto;gap:14px;
+          align-items:center;padding:12px 0;border-bottom:1px solid var(--line);
+          page-break-inside:avoid}
+  .konten img{width:96px;height:120px;object-fit:cover;border-radius:6px;
+              border:1px solid var(--line)}
+  .konten .meta{font-size:12px;color:var(--muted);margin-top:3px}
+  .konten .skor{font-size:19px;font-weight:800;text-align:right;white-space:nowrap}
+
+  table{width:100%;border-collapse:collapse;margin-top:12px;font-size:12px}
+  th{text-align:left;font-weight:700;color:var(--muted);
+     text-transform:uppercase;letter-spacing:.06em;font-size:10px;
+     padding:8px 6px;border-bottom:2px solid var(--line)}
+  td{padding:8px 6px;border-bottom:1px solid var(--line)}
+  td.n{text-align:right;font-variant-numeric:tabular-nums}
+
+  .catatan{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;
+           padding:14px 18px;margin-top:28px;font-size:13px;line-height:1.55}
+  .catatan b{font-weight:700}
+
+  footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);
+         font-size:11px;color:var(--muted)}
+
+  @media print{
+    body{max-width:none;padding:0}
+    h2{page-break-after:avoid}
+    .konten,.angka .k,.kesimpulan{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">{{BRAND}}</div>
+  <h1>Laporan konten {{PERIODE}}</h1>
+  <div class="tgl">Dibuat {{TANGGAL}} · {{JUMLAH_KONTEN}} konten · dibandingkan dengan {{PEMBANDING}}</div>
+</header>
+
+<div class="angka">
+  <div class="k">
+    <div class="n">{{JANGKAUAN}}</div>
+    <div class="l">jangkauan</div>
+    <div class="d naik">{{JANGKAUAN_DELTA}}</div>
+  </div>
+  <div class="k">
+    <div class="n">{{INTERAKSI}}</div>
+    <div class="l">tingkat interaksi</div>
+    <div class="d naik">{{INTERAKSI_DELTA}}</div>
+  </div>
+  <div class="k">
+    <div class="n">{{SIMPAN}}</div>
+    <div class="l">rasio simpan</div>
+    <div class="d turun">{{SIMPAN_DELTA}}</div>
+  </div>
+  <div class="k">
+    <div class="n">{{BUKAN_PENGIKUT}}</div>
+    <div class="l">bukan pengikut</div>
+    <div class="d naik">{{BUKAN_PENGIKUT_DELTA}}</div>
+  </div>
+</div>
+
+<div class="kesimpulan">
+  <h3>Yang perlu diketahui</h3>
+  <ul>
+    <li>{{KESIMPULAN_1}}</li>
+    <li>{{KESIMPULAN_2}}</li>
+    <li>{{KESIMPULAN_3}}</li>
+  </ul>
+</div>
+
+<h2>Tiga yang paling jalan</h2>
+<div class="konten">
+  <img src="{{GAMBAR}}" alt="">
+  <div>
+    <h3>{{JUDUL}}</h3>
+    <div class="meta">{{TANGGAL_POST}} · {{PILAR}} · {{JENIS}}</div>
+  </div>
+  <div class="skor">{{SKOR}}</div>
+</div>
+
+<h2>Tiga yang tertinggal</h2>
+<p>Bagian ini sengaja tetap ada. Yang turun sama pentingnya untuk dibaca.</p>
+<div class="konten">
+  <img src="{{GAMBAR}}" alt="">
+  <div>
+    <h3>{{JUDUL}}</h3>
+    <div class="meta">{{TANGGAL_POST}} · {{PILAR}} · {{JENIS}}</div>
+  </div>
+  <div class="skor">{{SKOR}}</div>
+</div>
+
+<h2>Pola yang terlihat</h2>
+<p>{{POLA}}</p>
+
+<h2>Rencana periode berikutnya</h2>
+<p>{{RENCANA}}</p>
+
+<h2>Semua konten</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Tanggal</th><th>Judul</th><th>Pilar</th>
+      <th class="n">Jangkauan</th><th class="n">Interaksi</th><th class="n">Simpan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>{{TGL}}</td><td>{{JUDUL}}</td><td>{{PILAR}}</td>
+      <td class="n">{{J}}</td><td class="n">{{I}}</td><td class="n">{{S}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="catatan">
+  <b>Batasan data.</b> {{BATASAN}}
+</div>
+
+<footer>
+  Dibuat MasKonten dari {{SUMBER_DATA}}. Angka diambil apa adanya dari data yang
+  diberikan, tanpa penyesuaian.
+</footer>
+
+</body>
+</html>

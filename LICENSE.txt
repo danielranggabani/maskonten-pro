@@ -1,0 +1,41 @@
+MasKonten Pro
+Hak cipta (c) 2026 MasKonten. Seluruh hak dilindungi.
+
+LINGKUP LISENSI
+Satu pembelian berlaku untuk satu orang perorangan, atau satu badan usaha
+beserta karyawannya.
+
+BOLEH
+- Dipakai untuk membuat konten milik sendiri.
+- Dipakai untuk membuat konten milik klien, termasuk sebagai jasa berbayar.
+- Diubah isinya untuk keperluan internal.
+- Dipasang di beberapa perangkat milik pemegang lisensi yang sama.
+
+TIDAK BOLEH
+- Dijual, disewakan, dipinjamkan, atau dibagikan ke pihak di luar lingkup
+  lisensi.
+- Diunggah ke repositori publik, forum, grup, atau tempat berbagi berkas.
+- Dijadikan bagian dari produk lain yang dijual.
+- Dipakai untuk membuat produk turunan yang bersaing dengan MasKonten.
+- Menghapus keterangan hak cipta ini.
+
+PEMBARUAN
+Pembelian mencakup berkas versi saat dibeli. Pembaruan diberikan selama masih
+tersedia, dan bukan bagian dari kewajiban yang dijanjikan.
+
+PENGEMBALIAN DANA
+Karena produk ini berupa berkas digital yang langsung bisa diunduh, pengembalian
+dana hanya berlaku kalau berkasnya tidak bisa dipakai sama sekali dan tidak bisa
+diperbaiki.
+
+TANPA JAMINAN
+Perangkat ini diberikan apa adanya, tanpa jaminan dalam bentuk apa pun. Pemberi
+lisensi tidak bertanggung jawab atas kerugian yang timbul dari pemakaiannya,
+termasuk tapi tidak terbatas pada hasil konten, biaya pemakaian API pihak
+ketiga, pelanggaran lisensi gambar yang dipilih pemakai, atau performa akun
+media sosial.
+
+TANGGUNG JAWAB PEMAKAI
+Pemakai bertanggung jawab atas kunci API miliknya sendiri beserta biayanya,
+memeriksa lisensi gambar yang dipakai, kebenaran fakta di dalam konten, dan
+kepatuhan pada aturan platform tempat konten diunggah.

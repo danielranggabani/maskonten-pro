@@ -1,0 +1,6 @@
+{
+  "nama": "majalah",
+  "catatan": "kontras naik, warna ditahan, grain halus. cocok untuk potret dan foto suasana.",
+  "grade": { "exposure": 1.02, "contrast": 1.15, "saturation": 0.85, "temp": -6 },
+  "texture": { "grain": 11, "vignette": 24 }
+}

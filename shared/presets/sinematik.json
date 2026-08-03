@@ -1,0 +1,6 @@
+{
+  "nama": "sinematik",
+  "catatan": "bayangan diangkat, warna dingin, vignette kuat. cocok untuk latar gelap.",
+  "grade": { "exposure": 0.98, "contrast": 1.2, "saturation": 0.78, "temp": -14 },
+  "texture": { "grain": 14, "vignette": 38 }
+}
